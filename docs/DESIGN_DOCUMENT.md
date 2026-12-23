@@ -8,7 +8,7 @@ Settlr makes shared money feel calm: every expense explains who paid, who owes, 
 
 The new identity is **Settlr** (no terminal punctuation), with the tagline **“Shared money, settled clearly.”** The Balanced S mark is two reciprocal ledger strokes converging toward equilibrium. It must work as a 16px favicon, a one-colour print mark, and an app icon without relying on the wordmark.
 
-Typography is Manrope variable for display, body, and tabular numeric amounts. Use 4px spacing increments, 8/14/22px radii, restrained shadows, and motion between 160–240ms. Honor `prefers-reduced-motion` and native reduced-motion settings.
+Typography pairs a serif display face (Fraunces on web, the platform serif on mobile) with DM Sans for body text; amounts are tabular numerals (DM Mono on web) and always carry the currency code. Use 4px spacing increments, 8/14/22px radii, restrained shadows, and motion between 160–240ms. Honor `prefers-reduced-motion` and native reduced-motion settings.
 
 Light semantic palette: canvas `#F5F7F3`, surface `#FFFFFF`, muted surface `#EAF0EC`, ink `#16231D`, muted text `#66736D`, border `#D4DED8`, primary pine `#0B6B57`, strong pine `#074A3D`, mint `#82D9B7`, positive `#167653`, negative `#B94A42`, warning `#8A5A0A`. Dark mode swaps to canvas `#0B1411`, surface `#121F1A`, ink `#F2F7F4`, muted `#A2B4AB`, border `#2B4036`, primary mint `#82D9B7`, and negative `#F28B80`.
 
