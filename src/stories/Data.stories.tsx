@@ -13,9 +13,13 @@ import {
   Progress,
   SkeletonRows,
   Stack,
+  IconTile,
 } from "../ui";
 
-const meta = { title: "Data/Rows and states", tags: ["autodocs"] } satisfies Meta;
+const meta = {
+  title: "Data/Rows and states",
+  tags: ["autodocs"],
+} satisfies Meta;
 export default meta;
 type Story = StoryObj<typeof meta>;
 
@@ -29,7 +33,9 @@ export const Rows: Story = {
             leading={<Avatar name="Asha Rai" />}
             title="Dinner at Thakali Kitchen"
             meta="Asha paid · 24 Dec · split 4 ways"
-            trailing={<Amount minor={-124000} currency="NPR" tone="out" sign="auto" />}
+            trailing={
+              <Amount minor={-124000} currency="NPR" tone="out" sign="auto" />
+            }
           />
         </li>
         <li>
@@ -55,7 +61,12 @@ export const Rows: Story = {
           />
         </li>
         <li>
-          <ListRow onClick={() => {}} title="A row as a button" meta="onClick without href" chevron />
+          <ListRow
+            onClick={() => {}}
+            title="A row as a button"
+            meta="onClick without href"
+            chevron
+          />
         </li>
       </List>
     </Card>
@@ -67,7 +78,13 @@ export const Amounts: Story = {
     <Stack gap={3}>
       <Amount minor={124050} currency="NPR" />
       <Amount minor={-124050} currency="USD" tone="auto" sign="auto" />
-      <Amount minor={124050} currency="EUR" tone="auto" sign="always" size="title" />
+      <Amount
+        minor={124050}
+        currency="EUR"
+        tone="auto"
+        sign="always"
+        size="title"
+      />
       <Amount minor={9999999900} currency="NPR" size="display" />
       <Amount minor={124050} currency="NPR" hidden />
     </Stack>
@@ -100,12 +117,31 @@ export const States: Story = {
         />
       </Card>
       <Card>
-        <ErrorState message="We couldn't load this group. Check your connection and try again." retry={() => {}} />
+        <ErrorState
+          message="We couldn't load this group. Check your connection and try again."
+          retry={() => {}}
+        />
       </Card>
       <Card>
-        <ErrorState title="Not found" message="This group does not exist or you are not a member." back={{ href: "#", label: "Back to groups" }} />
+        <ErrorState
+          title="Not found"
+          message="This group does not exist or you are not a member."
+          back={{ href: "#", label: "Back to groups" }}
+        />
       </Card>
       <InlineError message="Could not send the request." onDismiss={() => {}} />
     </Stack>
+  ),
+};
+
+export const IconTiles = {
+  render: () => (
+    <div style={{ display: "flex", gap: 12 }}>
+      <IconTile icon={<span aria-hidden>◎</span>} />
+      <IconTile icon={<span aria-hidden>◎</span>} tone="muted" />
+      <IconTile icon={<span aria-hidden>◎</span>} tone="positive" />
+      <IconTile icon={<span aria-hidden>◎</span>} tone="negative" />
+      <IconTile icon={<span aria-hidden>◎</span>} tone="warning" />
+    </div>
   ),
 };
